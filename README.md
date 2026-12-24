@@ -48,7 +48,7 @@ Install **Node.js 22+**, pnpm, and Git if Git activity is desired. The local rep
 | Run synthetic demo | `./run-local.sh demo --out reports/demo` | `run-local.cmd demo --out reports\demo` |
 | Serve a local report | `./run-local.sh serve reports/analyze --port=4085` | `run-local.cmd serve reports\analyze --port=4085` |
 
-The demo creates a clearly labeled **synthetic repository** beneath `reports/synthetic-repository`, including imports, HTML/CSS links, JSON and Markdown references, package metadata, a workflow, and a local Git commit. It does not scan a personal repository. Local reports are named `project-digital-twin.html` and `project-digital-twin.json`; there is no hosted site URL for this repository.
+The CLI and hosted demo generate a bundled fictional graph without creating, deleting or scanning any repository. The automated tests use temporary synthetic repositories; fixture creation refuses a nonempty directory rather than replacing existing data. Custom ignore names extend built-in ignores. Report URL credentials, queries, and fragments are omitted, but the remaining local paths and reference metadata may still be sensitive. Drift comparison identifies changed edge identities as well as net counts. Local reports are named `project-digital-twin.html` and `project-digital-twin.json`; there is no hosted site URL for this repository.
 
 ## Important limitations
 
@@ -71,7 +71,7 @@ MIT.
 
 ## Live Render Demo
 
-A responsive, synthetic/demo report is available at [https://project-digital-twin.onrender.com](https://project-digital-twin.onrender.com). The hosted view is read-only and preserves the repository's documented local-first boundaries.
+A responsive, synthetic/demo report is available at [https://project-digital-twin.onrender.com](https://project-digital-twin.onrender.com). The hosted view serves only the bundled fictional graph, never local architecture reports. The loopback file server serves only the two named regular report files.
 
 <!-- render-live-url:https://project-digital-twin.onrender.com -->
 
